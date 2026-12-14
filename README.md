@@ -20,6 +20,16 @@ An interactive study site for the **Nevada DMV knowledge (written) test**, plus 
 
 All graphics (about 60 road signs, intersections, cars, scenes) are original SVG drawn in code.
 
+## Publish to GitHub Pages
+
+The live site is served from the `gh-pages` branch, which holds the contents of `site/` at its root. After committing changes on `main`, run:
+
+```sh
+sh deploy/publish-pages.sh
+```
+
+In the repository's **Settings → Pages**, set the source to **Deploy from a branch**, branch `gh-pages`, folder `/ (root)`.
+
 ## Sources
 
 Facts follow the official **Nevada Driver Handbook (DMV 700, March 2024)**, available at [dmv.nv.gov](https://dmv.nv.gov). Source PDFs live in a local `resources/` folder that is not committed to this repository. Other resources were used only as background for topics; no text or images were copied. Laws change: always check [dmv.nv.gov](https://dmv.nv.gov) for current rules and fees.
