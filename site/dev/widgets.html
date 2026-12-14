@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script src="../js/theme.js"></script><link rel="stylesheet" href="../css/app.css"></head>
+<body><button id="themeBtn" style="display:none"></button><main class="wrap" id="main" style="padding:20px"></main>
+<script src="../js/core.js"></script><script src="../js/store.js"></script><script src="../js/signs.js"></script><script src="../js/art.js"></script><script src="../js/questions.js"></script><script src="../content/curriculum.js"></script><script src="../js/widgets.js"></script><script src="../js/widgets-scenes.js"></script><script src="../js/views.js"></script>
+<script>
+DT.onLeave=function(){};
+const only = location.search.slice(1);
+const list = ['signShapes','signalSim','pedSignal','laneLines','curbColors','parkDistances','hillParking','noZones','handSignals','demerits','bacLimits','order:crash','checklist:kit','childSeats','speedTime','headlights','floodDepth','laneSignals','pennyTest','dashLights','blindDistance','scenarios:row','scenarios:schoolbus','hazardScene:all','stoppingDistance','followDistance','roundabout','mirrors','maneuver:parallel','maneuver:threepoint','maneuver:perpendicular','skid','sipde','handPosition','desertTemp'];
+const m = document.getElementById('main');
+list.filter(x=>!only||x.startsWith(only)).forEach(w=>{const [n,a]=w.split(':'); m.insertAdjacentHTML('beforeend','<h3 id="'+n+'">'+w+'</h3><div data-widget="'+n+'" data-arg="'+(a||'')+'"></div>');});
+DT.mount(m);
+</script></body></html>

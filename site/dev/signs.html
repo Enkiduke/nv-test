@@ -1,0 +1,6 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{font:12px sans-serif;display:flex;flex-wrap:wrap;gap:10px;background:#ddd}div{width:110px;text-align:center}</style></head><body>
+<script src="../js/core.js"></script><script src="../js/signs.js"></script>
+<script>
+const ids = DT.signs.list.map(s=>s.id).concat(['speed-65','advisory-25','nv-plate','seatbelt','clipboard','radar','dash','wheel','eye','space','phone','wrench','pass-lines','no-alcohol','parking']);
+document.body.innerHTML = ids.map(id=>'<div>'+DT.signs.svg(id,100)+'<br>'+id+'</div>').join('');
+</script></body></html>

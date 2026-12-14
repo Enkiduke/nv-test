@@ -1,0 +1,13 @@
+debug.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Source PDFs (includes copyrighted textbook chapters) are kept locally only
+resources/
+.claude/settings.local.json
+
+# AI assistant files (kept locally only)
+CLAUDE.md
+AGENTS.md
+.claude/
